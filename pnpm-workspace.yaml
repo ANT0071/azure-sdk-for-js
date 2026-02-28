@@ -45,7 +45,7 @@ catalogs:
     chai-exclude: ^3.0.0
     dotenv: ^16.0.0
     nock: ^13.5.4
-    playwright: ^1.50.1
+    playwright: ^1.55.1
     vitest: ^3.2.3
   internal:
     '@azure/identity': 4.11.1
