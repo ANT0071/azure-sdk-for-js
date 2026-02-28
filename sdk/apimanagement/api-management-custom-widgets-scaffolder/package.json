@@ -58,13 +58,13 @@
     "eslint": "catalog:",
     "magic-string": "^0.30.8",
     "prettier": "^3.3.3",
-    "rollup": "^4.14.0",
+    "rollup": "^4.59.0",
     "typescript": "catalog:",
     "vitest": "catalog:testing"
   },
   "dependencies": {
     "chalk": "^4.1.2",
-    "glob": "^11.0.3",
+    "glob": "^12.0.0",
     "inquirer": "^9.2.17",
     "mustache": "^4.2.0",
     "tslib": "^2.6.2",
