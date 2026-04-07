@@ -134,7 +134,7 @@
     "dotenv": "catalog:testing",
     "eslint": "catalog:",
     "https-proxy-agent": "^7.0.0",
-    "node-forge": "^1.3.1",
+    "node-forge": "^1.4.0",
     "playwright": "catalog:testing",
     "typescript": "catalog:",
     "vitest": "catalog:testing",
